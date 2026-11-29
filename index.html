@@ -23,7 +23,7 @@
 <header><div class="wrap">
   <a class="brand" href="#top">Prix Guray<span>.</span></a>
   <nav aria-label="Primary">
-    <a href="#services">How I help</a><a href="#work">Sample work</a><a href="#ghl">GHL portfolio</a><a href="#experience">Experience</a><a href="#booking">Book a call</a><a class="pill" href="#contact">Contact</a>
+    <a href="#services">How I help</a><a href="#work">EA work</a><a href="#ghl">GHL portfolio</a><a href="#experience">Experience</a><a href="#booking">Book a call</a><a class="pill" href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -52,38 +52,87 @@
 </div></section>
 
 <section class="block" id="work"><div class="wrap split">
-  <div><h2>Sample work</h2><p class="intro">Three examples of how I organize everyday administrative work.</p></div>
+  <div><h2>Executive assistant work</h2><p class="intro">How I run an executive's inbox, calendar, reports, and follow-ups day to day.</p><p class="points">Email · Calendar · Reporting · Follow-ups</p></div>
   <div>
-    <div class="tabs" role="tablist" aria-label="Sample work examples">
-      <button class="tab" role="tab" id="t-weekly" aria-controls="p-weekly" aria-selected="true" data-t="weekly">Weekly priorities</button>
-      <button class="tab" role="tab" id="t-eod" aria-controls="p-eod" aria-selected="false" data-t="eod">End-of-day report</button>
-      <button class="tab" role="tab" id="t-crm" aria-controls="p-crm" aria-selected="false" data-t="crm">CRM follow-ups</button>
+    <div class="tabs" role="tablist" aria-label="Executive assistant work samples">
+      <button class="tab" role="tab" id="t-inbox" aria-controls="p-inbox" aria-selected="true" data-t="inbox">Inbox management</button>
+      <button class="tab" role="tab" id="t-cal" aria-controls="p-cal" aria-selected="false" data-t="cal">Schedule reminders</button>
+      <button class="tab" role="tab" id="t-eod" aria-controls="p-eod" aria-selected="false" data-t="eod">EOD / EOW report</button>
+      <button class="tab" role="tab" id="t-fu" aria-controls="p-fu" aria-selected="false" data-t="fu">Follow-up tracker</button>
     </div>
-    <div class="panel" role="tabpanel" id="p-weekly" aria-labelledby="t-weekly" data-p="weekly">
-      <p>Every appointment has a purpose, preparation, and follow-up.</p>
-      <div class="scroll"><table><tr><th>When</th><th>Priority</th><th>Preparation / next action</th><th>Status</th></tr>
-      <tr><td>Mon, 10 AM</td><td>Weekly planning</td><td>Prepare priorities and open questions</td><td>Ready</td></tr>
-      <tr><td>Tue, 11 AM</td><td>Vendor check-in</td><td>Request updated delivery estimate</td><td>Follow up</td></tr>
-      <tr><td>Wed, 2 PM</td><td>Project review</td><td>Collect updates and decision points</td><td>Scheduled</td></tr>
-      <tr><td>Fri, 3 PM</td><td>Weekly wrap-up</td><td>Summarize progress and carry-over tasks</td><td>Planned</td></tr></table></div>
-    </div>
-    <div class="panel" role="tabpanel" id="p-eod" aria-labelledby="t-eod" data-p="eod" hidden>
-      <p>A daily report that makes the decision you need to make easy to find.</p>
+
+    <div class="panel" role="tabpanel" id="p-inbox" aria-labelledby="t-inbox" data-p="inbox">
+      <p>Inbox zero across several business and personal accounts. Every email is labeled, urgent items are flagged, and only what needs the executive stays in view.</p>
+      <div class="ea-mock">
+        <div class="ea-bar"><i></i><i></i><i></i><span>Inbox · 4 need you · 37 filed today</span></div>
+        <ul class="ea-mail">
+          <li><span class="lbl red">Urgent</span><b>Insurance carrier</b><em>Form due Friday, needs your signature</em><small>Flagged</small></li>
+          <li><span class="lbl gold">For decision</span><b>Equipment vendor</b><em>Two quotes attached for the new device</em><small>In EOD</small></li>
+          <li><span class="lbl blue">Patient</span><b>Website form</b><em>Reschedule request for next week</em><small>Replied</small></li>
+          <li><span class="lbl">Billing</span><b>Payment processor</b><em>Monthly statement available</em><small>Filed</small></li>
+          <li><span class="lbl">Newsletters</span><b>Industry update</b><em>Weekly digest</em><small>Filed</small></li>
+        </ul>
+      </div>
       <div class="cols3">
-        <div><h3>Completed today</h3><p>Organized the shared inbox. Updated meeting notes. Confirmed tomorrow's calendar.</p></div>
-        <div><h3>Needs your input</h3><p>Vendor quote is ready for review. Confirm whether to proceed before I schedule the next step.</p></div>
-        <div><h3>Next work session</h3><p>Follow up on pending replies. Update the task tracker. Prepare the weekly summary.</p></div>
+        <div><h3>Sort</h3><p>Labels for urgent, decisions, patients, billing, vendors, and newsletters.</p></div>
+        <div><h3>Act</h3><p>Reply to routine messages, draft the rest for approval, and file receipts.</p></div>
+        <div><h3>Surface</h3><p>Only what needs the executive's attention goes into the end-of-day report.</p></div>
       </div>
     </div>
-    <div class="panel" role="tabpanel" id="p-crm" aria-labelledby="t-crm" data-p="crm" hidden>
-      <p>Every lead gets a stage, a next action, and a due date.</p>
-      <div class="scroll"><table><tr><th>Fictional lead</th><th>Stage</th><th>Next action</th><th>Due</th></tr>
-      <tr><td>Example business A</td><td>New inquiry</td><td>Review request and prepare a reply</td><td>Today</td></tr>
-      <tr><td>Example business B</td><td>Awaiting response</td><td>Send an approved follow-up</td><td>Tomorrow</td></tr>
-      <tr><td>Example business C</td><td>Meeting booked</td><td>Confirm details and prepare notes</td><td>Before meeting</td></tr>
-      <tr><td>Example business D</td><td>Closed</td><td>Record outcome and close task</td><td>Complete</td></tr></table></div>
+
+    <div class="panel" role="tabpanel" id="p-cal" aria-labelledby="t-cal" data-p="cal" hidden>
+      <p>A short schedule message the executive can read in ten seconds, sent every morning by WhatsApp.</p>
+      <div class="ea-phone">
+        <div class="ea-bubble">
+          <p>Good morning, Dr. Lee! Here's your schedule at a glance:</p>
+          <p class="day">Today, Tue</p>
+          <p>1️⃣ <b>9:00 AM</b> Team huddle (Zoom)</p>
+          <p>2️⃣ <b>11:30 AM</b> Vendor call: equipment quotes</p>
+          <p>3️⃣ <b>2:00 PM</b> Consultation calls (3 booked)</p>
+          <p class="day">Tomorrow, Wed</p>
+          <p>1️⃣ <b>10:00 AM</b> Accountant: monthly review</p>
+          <p>2️⃣ <b>4:00 PM</b> Dentist appointment (personal)</p>
+          <p class="addr">📍 123 Sample St., Suite 4</p>
+          <small>7:02 AM ✓✓</small>
+        </div>
+        <ul class="settings ea-list">
+          <li>Sent <b>Every morning before the day starts</b></li>
+          <li>Includes <b>Business and personal calendars</b></li>
+          <li>Conflicts <b>Flagged and fixed the day before</b></li>
+          <li>Prep <b>Notes and links attached to each meeting</b></li>
+          <li>Changes <b>Updated and resent right away</b></li>
+        </ul>
+      </div>
     </div>
-    <p class="note">Illustrative samples with fictional information. They are demonstrations, not client records or claimed client results.</p>
+
+    <div class="panel" role="tabpanel" id="p-eod" aria-labelledby="t-eod" data-p="eod" hidden>
+      <p>End-of-day and end-of-week reports built so the executive sees the decisions first.</p>
+      <div class="ea-report">
+        <div class="ea-rhead"><b>End-of-Week Report</b><span>Week of Nov 16–20 · Prepared by Prix Guray</span></div>
+        <div class="ea-rsum"><b>Summary</b><p>Inbox at zero across all accounts. 14 leads followed up, 6 consultations booked. One vendor quote needs your decision.</p></div>
+        <div class="scroll"><table><tr><th>Key accomplishment</th><th>Impact</th></tr>
+          <tr><td>Called back 14 open leads</td><td>6 consultations booked</td></tr>
+          <tr><td>Rebuilt the consultation calendar</td><td>No double bookings this week</td></tr>
+          <tr><td>Monthly Stripe and website check</td><td>All payments and pages working</td></tr></table></div>
+        <div class="cols3">
+          <div><h3>Needs your decision</h3><p>Approve vendor quote A or B before Friday.</p></div>
+          <div><h3>Waiting on others</h3><p>Accountant to send the October statements.</p></div>
+          <div><h3>Next week</h3><p>Holiday promo email, weekend lead call-backs, lead report.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-fu" aria-labelledby="t-fu" data-p="fu" hidden>
+      <p>A shared tracker so every client, vendor, and lead has an owner, a next step, and a due date.</p>
+      <div class="scroll"><table><tr><th>Contact</th><th>Type</th><th>Last touch</th><th>Next action</th><th>Due</th><th>Status</th></tr>
+      <tr><td>Client A</td><td>New lead</td><td>Inquiry via Instagram</td><td>Call back, send booking link</td><td>Today</td><td><span class="st hot">Urgent</span></td></tr>
+      <tr><td>Client B</td><td>Patient</td><td>Voicemail left</td><td>Second call, then SMS</td><td>Tomorrow</td><td><span class="st">Pending</span></td></tr>
+      <tr><td>Vendor C</td><td>Vendor</td><td>Quote requested</td><td>Chase updated pricing</td><td>Thu</td><td><span class="st">Waiting</span></td></tr>
+      <tr><td>Client D</td><td>Lead</td><td>Asked for a weekend call</td><td>Call Saturday morning</td><td>Sat</td><td><span class="st">Scheduled</span></td></tr>
+      <tr><td>Client E</td><td>Patient</td><td>Consult completed</td><td>Send thank-you and package info</td><td>Done</td><td><span class="st ok">Closed</span></td></tr></table></div>
+    </div>
+
+    <p class="note">Illustrative samples with fictional names and information. They show how I work, not real client records or results.</p>
   </div>
 </div></section>
 
